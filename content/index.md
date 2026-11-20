@@ -1,5 +1,6 @@
 ---
-title: 个人文档
+title: 个人技术文档
+description: 记录前端、后端、移动端和工程化的开发实践与常见问题。
 navigation: false
 ---
 
@@ -8,10 +9,10 @@ navigation: false
 orientation: horizontal
 ---
 #title
-个人前端文档
+个人技术文档
 
 #description
-涵盖 Vue、React、Node.js、工程化、移动端开发等前端技术的完整文档集合。
+记录前端、后端、移动端和工程化的开发实践与常见问题。
 
 #links
   :::u-button
