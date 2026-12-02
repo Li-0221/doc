@@ -3,11 +3,11 @@ export default defineAppConfig({
     locale: 'zh-CN',
   },
   header: {
-    title: 'Li 技术文档',
+    title: '个人技术文档',
   },
   seo: {
-    title: '后端工程与全栈技术文档',
-    description: '聚焦 NestJS、FastAPI、数据库与 ORM、Redis 缓存并发及全栈工程交付实践。',
+    title: '个人技术文档',
+    description: '记录后端架构、数据库与缓存、前端开发与工程化的开发实践与常见问题。',
   },
   github: {
     url: 'https://github.com/Li-0221/doc',
