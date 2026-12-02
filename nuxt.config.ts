@@ -7,7 +7,7 @@ export default defineNuxtConfig({
     head: {
       templateParams: {
         site: {
-          name: '个人技术文档',
+          name: 'Doc Nuxt',
           url: 'https://Li-0221.github.io/doc/',
         },
         separator: '|',
@@ -16,7 +16,7 @@ export default defineNuxtConfig({
   },
   site: {
     url: 'https://Li-0221.github.io',
-    name: '个人技术文档',
+    name: 'Doc Nuxt',
   },
   image: {
     provider: 'none',
