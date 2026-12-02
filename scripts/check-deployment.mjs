@@ -27,8 +27,23 @@ for (const file of htmlFiles(output)) {
 
 const index = readFileSync(join(output, 'index.html'), 'utf8')
 assert.ok(/href="\/doc\/_nuxt\/[^\"]+\.css"/.test(index), 'The stylesheet must use the Pages base path')
+assert.ok(index.includes('href="/doc/nestjs/architecture-fastify"'), 'Homepage must highlight NestJS backend docs')
+assert.ok(index.includes('href="/doc/fastapi/architecture-lifecycle"'), 'Homepage must highlight FastAPI backend docs')
+assert.ok(index.includes('href="/doc/database/postgresql-mysql-practice"'), 'Homepage must link to database & ORM docs')
+assert.ok(index.includes('href="/doc/redis/data-structures-and-keys"'), 'Homepage must link to Redis docs')
 assert.ok(index.includes('href="/doc/vue/vue3"'), 'Navigation must use the Pages base path')
 assert.ok(index.includes('href="https://resume.inwe-ai.com/"'), 'Homepage must link to the resume site')
+
+for (const page of [
+  'nestjs/architecture-fastify.html',
+  'fastapi/architecture-lifecycle.html',
+  'database/postgresql-mysql-practice.html',
+  'redis/data-structures-and-keys.html',
+  'serve/booking-field-labels.html',
+]) {
+  assert.ok(existsSync(join(output, page)), `Expected generated page: ${page}`)
+}
+
 const standard = readFileSync(join(output, 'engineering/standard.html'), 'utf8')
 assert.ok(standard.includes('src="/doc/images/Prettier.png"'), 'Local images must use static Pages URLs')
 assert.ok(existsSync(join(output, 'images/Prettier.png')), 'The referenced image must exist in the Pages output')

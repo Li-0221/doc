@@ -7,7 +7,7 @@ export default defineNuxtConfig({
     head: {
       templateParams: {
         site: {
-          name: 'Doc Nuxt',
+          name: 'Li 技术文档',
           url: 'https://Li-0221.github.io/doc/',
         },
         separator: '|',
@@ -16,7 +16,7 @@ export default defineNuxtConfig({
   },
   site: {
     url: 'https://Li-0221.github.io',
-    name: 'Doc Nuxt',
+    name: 'Li 技术文档',
   },
   image: {
     provider: 'none',
@@ -25,7 +25,26 @@ export default defineNuxtConfig({
     build: {
       markdown: {
         highlight: {
-          langs: ['bash', 'diff', 'json', 'js', 'ts', 'html', 'css', 'vue', 'shell', 'mdc', 'md', 'yaml', 'python'],
+          langs: [
+            'bash',
+            'diff',
+            'json',
+            'js',
+            'ts',
+            'html',
+            'css',
+            'vue',
+            'shell',
+            'mdc',
+            'md',
+            'yaml',
+            'python',
+            'sql',
+            'prisma',
+            'dockerfile',
+            'nginx',
+            'lua',
+          ],
         },
       },
     },
@@ -37,6 +56,6 @@ export default defineNuxtConfig({
     preset: 'github-pages',
   },
   experimental: {
-    payloadExtraction: false
-  }
+    payloadExtraction: false,
+  },
 })
